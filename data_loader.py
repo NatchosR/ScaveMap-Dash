@@ -106,9 +106,9 @@ from dotenv import load_dotenv
 import os
 #LOAD MAP TOKEN
 load_dotenv()
-access_token = os.getenv('ACESSS_TOKEN')
+access_token = os.getenv('ACCESS_TOKEN')
 BASEMAPS = {
-"OpenStreetMap": f"https://api.maptiler.com/maps/basic-v2/style.json?key={ACESSS_TOKEN}",
-"Satellite": f"https://api.maptiler.com/maps/hybrid/style.json?key={ACESSS_TOKEN}",
-"Dark": f"https://api.maptiler.com/maps/darkmatter/style.json?key={ACESSS_TOKEN}"
+"OpenStreetMap": f"https://api.maptiler.com/maps/basic-v2/style.json?key={ACCESS_TOKEN}",
+"Satellite": f"https://api.maptiler.com/maps/hybrid/style.json?key={ACCESS_TOKEN}",
+"Dark": f"https://api.maptiler.com/maps/darkmatter/style.json?key={ACCESS_TOKEN}"
 }
